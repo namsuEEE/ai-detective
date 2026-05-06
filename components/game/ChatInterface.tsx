@@ -36,7 +36,7 @@ export default function ChatInterface() {
   const [input, setInput] = useState('');
   const [isTyping, setIsTyping] = useState(false);
   const chatEndRef = useRef<HTMLDivElement>(null);
-  const contextRef = useRef<Record<string, { askedKeywords: Set<string>; suspicionDelta: number; turnCount: number }>>({});
+  const contextRef = useRef<Record<string, { suspectId: string; askedKeywords: Set<string>; suspicionDelta: number; turnCount: number }>>({});
 
   const activeSuspect = suspects.find(s => s.id === selectedSuspect);
   const history = selectedSuspect ? (chatHistories[selectedSuspect] ?? []) : [];
@@ -47,7 +47,7 @@ export default function ChatInterface() {
 
   const getOrCreateContext = (suspectId: string) => {
     if (!contextRef.current[suspectId]) {
-      contextRef.current[suspectId] = { askedKeywords: new Set(), suspicionDelta: 0, turnCount: 0 };
+      contextRef.current[suspectId] = { suspectId, askedKeywords: new Set(), suspicionDelta: 0, turnCount: 0 };
     }
     return contextRef.current[suspectId];
   };
