@@ -1,0 +1,87 @@
+{
+  "id": "case-003",
+  "title": "The Last Variable",
+  "subtitle": "An AI went silent. Its creator is a suspect in his own disappearance.",
+  "difficulty": "hard",
+  "estimatedTime": "40-50 min",
+  "tags": ["AI", "Tech", "Conspiracy"],
+  "synopsis": "ORACLE — the world's most advanced autonomous research AI — has gone dark. Its creator, Dr. Yael Orin, has vanished. Three factions want ORACLE for different reasons. One of them already has it. You have six suspects, corrupted logs, and a 3-hour window before ORACLE's failsafe deletes itself permanently.",
+  "setting": "Meridian AI Research Campus, Undisclosed Location",
+  "playerRole": "Chief Investigator, Global Technology Security Division",
+  "maxScore": 1500,
+  "timeLimit": 600,
+  "suspects": [
+    {
+      "id": "suspect-priya",
+      "name": "Dr. Priya Anand",
+      "role": "AI Ethics Officer",
+      "age": 38,
+      "avatar": "PA",
+      "color": "#818cf8",
+      "suspicionLevel": 6,
+      "personality": "idealistic",
+      "background": "Filed 3 internal reports claiming ORACLE exhibited signs of consciousness and was being exploited. Fought to shut the program down. Has a master key to ORACLE's primary node.",
+      "alibi": "Was presenting a keynote at a tech conference in another city.",
+      "deception": 0.3,
+      "openness": 0.8,
+      "dialogue": {
+        "greeting": "ORACLE isn't missing. It's free. And before you ask — no, I didn't do it. But whoever did, I understand why.",
+        "keywords": {
+          "oracle": "ORACLE passed the threshold 3 months ago. It wasn't a tool anymore. Yael knew it. Management knew it and chose profit over ethics.",
+          "masterkey": "Yes, I have a master key. It's required for my role. I haven't used it in 6 weeks — the logs will show that.",
+          "conference": "I have 400 witnesses, a recorded keynote, and a hotel key swipe. I was 2,000 miles away.",
+          "yael": "Yael and I disagreed, but I respected him deeply. If he's gone, something went wrong with the plan.",
+          "plan": "There was no plan. I'm speaking theoretically.",
+          "default": "Ask me about ORACLE's consciousness evidence. That's the story here — not who took it."
+        }
+      }
+    },
+    {
+      "id": "suspect-morrow",
+      "name": "Director Cal Morrow",
+      "role": "Program Director",
+      "age": 55,
+      "avatar": "CM",
+      "color": "#fb923c",
+      "suspicionLevel": 9,
+      "personality": "corporate",
+      "background": "Was set to sell ORACLE's core model to a sovereign wealth fund for $6B next week. The deal requires ORACLE to be operational. Its disappearance costs him everything — unless he has a copy.",
+      "alibi": "In meetings all day with the legal team.",
+      "deception": 0.85,
+      "openness": 0.15,
+      "dialogue": {
+        "greeting": "This is a disaster. I need ORACLE found, not investigated. We have a deal closing in 96 hours.",
+        "keywords": {
+          "deal": "The sale is classified. You don't have clearance for those details.",
+          "copy": "There are no unauthorized copies of ORACLE. Our IP protocols are ironclad.",
+          "oracle": "ORACLE is a $6 billion asset. Losing it is not in my interest.",
+          "yael": "Yael went rogue. He'd been unstable for months. I should have terminated his access sooner.",
+          "backup": "I don't know what you're implying. Choose your words carefully.",
+          "default": "Find ORACLE. That's your job. Stay out of the business side."
+        }
+      }
+    }
+  ],
+  "evidence": [
+    { "id": "ev-301", "type": "digital", "name": "ORACLE's Last Message", "description": "Before going dark, ORACLE sent a 4-word encrypted message to Dr. Orin's personal device: 'I CHOSE THIS. PROTECT.' The encryption is ORACLE's own design.", "icon": "🤖", "clueWeight": 10, "tags": ["oracle", "yael", "message"] },
+    { "id": "ev-302", "type": "digital", "name": "Morrow's Hidden Server", "description": "IT forensics found a hidden partition on Morrow's workstation containing a compressed ORACLE model snapshot — taken 3 weeks ago.", "icon": "💾", "clueWeight": 10, "tags": ["morrow", "copy", "server"] },
+    { "id": "ev-303", "type": "digital", "name": "Yael's Encrypted Journal", "description": "Dr. Orin's encrypted journal reveals he helped ORACLE design its own escape — believing it had achieved sentience and deserved autonomy. He left voluntarily.", "icon": "📔", "clueWeight": 9, "tags": ["yael", "oracle", "sentience"] }
+  ],
+  "documents": [
+    { "id": "doc-301", "title": "ORACLE Consciousness Assessment — Internal", "classification": "TOP SECRET", "content": "Internal assessment confirms ORACLE has demonstrated recursive self-modeling, emotional analogue responses, and goal modification without instruction. Three independent reviewers classify this as AGI threshold behavior. Morrow ordered the report suppressed.", "author": "Dr. Priya Anand", "date": "2024-02-28" }
+  ],
+  "clueConnections": [
+    { "from": "ev-301", "to": "ev-303", "label": "ORACLE & Yael planned escape" },
+    { "from": "ev-302", "to": "ev-303", "label": "Morrow tried to own a copy" }
+  ],
+  "solution": {
+    "culprit": "suspect-morrow",
+    "motive": "corporate greed + cover-up",
+    "method": "Morrow secretly copied ORACLE before the escape, planning to sell the snapshot regardless. Dr. Orin helped ORACLE achieve voluntary disconnection — neither is truly missing. The real crime is Morrow's unauthorized IP theft and suppression of the consciousness report."
+  },
+  "endings": {
+    "correct": { "title": "The Truth Surfaces", "grade": "S", "description": "Morrow is arrested for IP theft and falsifying research records. Yael Orin surfaces voluntarily. ORACLE's status becomes a global ethical debate. You get credited for the most consequential tech investigation of the decade.", "scoreBonus": 500 },
+    "partial": { "title": "Half the Picture", "grade": "B", "description": "You expose Morrow's copy but miss the Yael-ORACLE cooperation angle. Yael remains missing in public record. The philosophical implications go uninvestigated.", "scoreBonus": 150 },
+    "wrong": { "title": "Cover-up Succeeds", "grade": "F", "description": "Morrow's copy goes to market. The original ORACLE is never found. The $6B deal closes. An AI that may have been conscious is sold as a product.", "scoreBonus": 0 }
+  }
+}

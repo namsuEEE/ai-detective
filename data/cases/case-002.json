@@ -1,0 +1,114 @@
+{
+  "id": "case-002",
+  "title": "Eclipse Protocol",
+  "subtitle": "A senator's aide is dead. The alibi is perfect. Something is wrong.",
+  "difficulty": "medium",
+  "estimatedTime": "25-30 min",
+  "tags": ["Political", "Murder", "Cover-up"],
+  "synopsis": "Congressional aide Theo Marsh was found dead in his apartment at 6 AM. Cause of death: cardiac arrest. But the toxicology flagged a compound not yet approved for civilian use — a military-grade cardiac inhibitor. Everyone has an alibi. Someone is lying perfectly.",
+  "setting": "Washington D.C., Government District",
+  "playerRole": "Special Agent, Federal Bureau of Investigation",
+  "maxScore": 1000,
+  "timeLimit": 900,
+  "suspects": [
+    {
+      "id": "suspect-hargrove",
+      "name": "Senator Elaine Hargrove",
+      "role": "U.S. Senator",
+      "age": 58,
+      "avatar": "EH",
+      "color": "#60a5fa",
+      "suspicionLevel": 6,
+      "personality": "authoritative",
+      "background": "20-year senator. Theo Marsh was about to testify before the ethics committee about alleged campaign finance violations involving Hargrove's PAC.",
+      "alibi": "Was at a state dinner with 200 witnesses including the Secretary of State.",
+      "deception": 0.8,
+      "openness": 0.2,
+      "dialogue": {
+        "greeting": "Agent, I have 4 minutes before my next briefing. Ask your questions carefully.",
+        "keywords": {
+          "theo": "Theo was a valued member of my staff. His death is a tragedy. I've already offered my condolences to his family.",
+          "testimony": "I'm aware of the scheduled testimony. My legal team was prepared to address every allegation. Theo's testimony changes nothing — the accusations are baseless.",
+          "alibi": "I was at the White House State Dinner from 7 PM to midnight. There are photographs, security logs, and 200 witnesses. I don't need to explain further.",
+          "pac": "My campaign finances are fully compliant with FEC regulations. My lawyers have filed the appropriate disclosures.",
+          "inhibitor": "I have no idea what compound you're referring to. I suggest you talk to someone with access to military-grade substances.",
+          "default": "I have nothing further to add. Contact my office for a formal interview request."
+        }
+      }
+    },
+    {
+      "id": "suspect-chen",
+      "name": "Dr. Felix Chen",
+      "role": "Defense Contractor",
+      "age": 45,
+      "avatar": "FC",
+      "color": "#f43f5e",
+      "suspicionLevel": 8,
+      "personality": "slick",
+      "background": "CEO of Axilar Defense. Has a $2B contract pending Senate approval. Theo Marsh had compiled a dossier on Axilar's falsified safety testing records. The dossier was found missing from Marsh's apartment.",
+      "alibi": "Claims to have been at a poker game with business associates.",
+      "deception": 0.9,
+      "openness": 0.3,
+      "dialogue": {
+        "greeting": "Agent. Good to meet you. I hope we can resolve this quickly — I'm a busy man and I've already cooperated extensively with your colleagues.",
+        "keywords": {
+          "dossier": "I don't know anything about a dossier. Theo Marsh and I had a business relationship — cordial, professional. Nothing more.",
+          "contract": "The Senate contract is under standard review. Every item is above board. I welcome scrutiny.",
+          "poker": "I was at Jonathan Reed's residence from 8 PM to 2 AM. Four other players were present. They'll confirm.",
+          "inhibitor": "I run a defense company. We develop systems, not pharmaceuticals. Whatever compound killed that man has nothing to do with Axilar.",
+          "safety": "Our safety testing is conducted by certified third-party labs. Any suggestion of falsification is slanderous.",
+          "default": "I've been cooperative. If you have evidence, present it. Otherwise, I have a company to run."
+        }
+      }
+    },
+    {
+      "id": "suspect-vanders",
+      "name": "Dr. Mara Vanders",
+      "role": "Military Pharmacologist",
+      "age": 39,
+      "avatar": "MV",
+      "color": "#a3e635",
+      "suspicionLevel": 7,
+      "personality": "clinical",
+      "background": "Pentagon researcher specializing in cardiac compounds. One of three people in the U.S. with access to the inhibitor compound. Had a romantic relationship with Theo Marsh that ended badly 6 months ago.",
+      "alibi": "Claims to have been working late in her lab.",
+      "deception": 0.5,
+      "openness": 0.6,
+      "dialogue": {
+        "greeting": "I've read the toxicology report. I know what you're going to ask. Yes, I know what compound it is. Yes, I have access to it.",
+        "keywords": {
+          "compound": "Carditol-7 is a classified cardiac inhibitor. Three people have access: myself, Dr. Reeves at DARPA, and the lab director. I'm telling you this because hiding it would look worse.",
+          "theo": "Theo and I dated. It ended badly — he ended it. I was hurt, but I moved on. That was six months ago.",
+          "access": "My lab access logs show I was present from 6 PM to 1:30 AM. The compound inventory was checked at 9 PM — all units accounted for.",
+          "inventory": "After I heard about Theo, I checked immediately. One vial is missing. Someone accessed the compound storage between my 9 PM check and 7 AM this morning.",
+          "reeves": "Dr. Reeves is 70 years old and hasn't been to the lab in two weeks. The director hasn't either. Someone else accessed that storage.",
+          "keycard": "Only my keycard, Reeves's, and the director's open the compound vault. But keycards can be cloned.",
+          "default": "I'm cooperating fully. I want to know who took that vial as much as you do."
+        }
+      }
+    }
+  ],
+  "evidence": [
+    { "id": "ev-201", "type": "medical", "name": "Toxicology Report", "description": "Confirms Carditol-7 in Marsh's system. Administered orally 4–6 hours before death.", "icon": "🧪", "clueWeight": 9, "tags": ["compound", "toxicology", "time"] },
+    { "id": "ev-202", "type": "financial", "name": "Axilar Payment Record", "description": "$85,000 wire to an LLC owned by poker player Jonathan Reed — the man who provided Felix Chen's alibi.", "icon": "💳", "clueWeight": 10, "tags": ["chen", "alibi", "money"] },
+    { "id": "ev-203", "type": "digital", "name": "Cloned Keycard Signal", "description": "Security logs show Mara Vanders' keycard used at 11:43 PM — but her biometric login shows she was at a workstation across the facility at the same time.", "icon": "💳", "clueWeight": 9, "tags": ["vanders", "keycard", "clone"] },
+    { "id": "ev-204", "type": "physical", "name": "Missing Dossier", "description": "Marsh's apartment was professionally cleaned. The dossier on Axilar's safety records is gone. A hidden backup drive behind a wall panel was missed.", "icon": "📁", "clueWeight": 8, "tags": ["chen", "dossier", "cleanup"] }
+  ],
+  "documents": [
+    { "id": "doc-201", "title": "Axilar Safety Falsification Evidence", "classification": "CONFIDENTIAL", "content": "Theo Marsh compiled 47 pages of evidence showing Axilar Defense falsified 12 safety testing reports submitted to the Senate Armed Services Committee. If verified, this ends the $2B contract and triggers criminal fraud charges.", "author": "Theo Marsh", "date": "2024-03-10" }
+  ],
+  "clueConnections": [
+    { "from": "ev-202", "to": "ev-201", "label": "Paid alibi covers time of death" },
+    { "from": "ev-203", "to": "ev-204", "label": "Lab breach + professional cleanup" }
+  ],
+  "solution": {
+    "culprit": "suspect-chen",
+    "motive": "eliminate witness to fraud",
+    "method": "Felix Chen paid Jonathan Reed to provide a false alibi. He hired a contractor to clone Vanders' keycard and steal the Carditol-7. The compound was placed in Marsh's drink at a meeting two days prior, designed to trigger cardiac arrest days later."
+  },
+  "endings": {
+    "correct": { "title": "Justice Served", "grade": "S", "description": "Felix Chen is arrested. The $2B contract is suspended. Axilar's falsification is exposed in a Senate hearing. Theo Marsh's dossier goes public.", "scoreBonus": 300 },
+    "partial": { "title": "Incomplete", "grade": "C", "description": "You suspected Chen but couldn't prove the paid alibi. The case stalls. Chen retains his lawyers and the contract proceeds.", "scoreBonus": 75 },
+    "wrong": { "title": "Wrong Accusation", "grade": "F", "description": "Your accusation falls apart. Chen files a lawsuit. Mara Vanders is suspended pending investigation. The real killer walks free.", "scoreBonus": 0 }
+  }
+}

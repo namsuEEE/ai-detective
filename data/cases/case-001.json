@@ -1,0 +1,229 @@
+{
+  "id": "case-001",
+  "title": "The Midnight Signal",
+  "subtitle": "A cryptic transmission. A missing engineer. Three suspects.",
+  "difficulty": "easy",
+  "estimatedTime": "15-20 min",
+  "tags": ["Cyber", "Corporate", "Intrigue"],
+  "synopsis": "At 00:47 AM, a classified data signal was broadcast from NovaTech's server room. Lead engineer Marcus Hale is missing. The security system was disabled from the inside. You have three suspects, a trail of encrypted files, and one hour before the data reaches its unknown recipient.",
+  "setting": "NovaTech Research Facility, Night",
+  "playerRole": "Senior Detective, Digital Crimes Division",
+  "maxScore": 1000,
+  "timeLimit": 1200,
+
+  "suspects": [
+    {
+      "id": "suspect-diana",
+      "name": "Diana Voss",
+      "role": "Head of Security",
+      "age": 41,
+      "avatar": "DV",
+      "color": "#c084fc",
+      "suspicionLevel": 3,
+      "personality": "guarded",
+      "background": "Former military intelligence. Has highest-level access to all security systems. Known to have had a heated argument with Marcus two days ago.",
+      "alibi": "Claims to have been running routine diagnostics in the control room.",
+      "deception": 0.7,
+      "openness": 0.3,
+      "dialogue": {
+        "greeting": "Detective. I've been expecting you. I run a tight operation here — whatever happened tonight is not the result of a security failure on my part.",
+        "keywords": {
+          "argument": "Marcus and I disagreed professionally. He wanted to bypass the biometric vault protocol — I refused. That's procedure, not a motive.",
+          "access": "Yes, I have the highest clearance. That's precisely why I would never misuse it. My entire career is built on integrity.",
+          "alibi": "I was in the control room from 23:30. The system logs will confirm this — assuming someone hasn't tampered with them.",
+          "signal": "I detected an anomaly at 00:52. By the time I traced it, the broadcast was complete. Five minutes. Whoever did this knew exactly how long they had.",
+          "vault": "The vault requires my biometric AND a secondary passkey. Marcus had the passkey. I had the biometrics. Together we could open it. Alone? Neither of us could.",
+          "logs": "Someone modified the security logs between 00:40 and 00:55. That fifteen-minute window was surgically removed. It takes administrator-level knowledge to do that.",
+          "marcus": "Marcus is brilliant but reckless. He cared more about the research than the protocols surrounding it. I warned management about him six months ago.",
+          "data": "I don't know what was in that signal. That data was above even my clearance level.",
+          "money": "I make a very comfortable salary, Detective. I have no need for whatever someone is paying for stolen research.",
+          "default": "I've told you everything I know. You should be looking at who had both the technical skill and the motivation."
+        }
+      }
+    },
+    {
+      "id": "suspect-leon",
+      "name": "Leon Park",
+      "role": "Junior Data Analyst",
+      "age": 27,
+      "avatar": "LP",
+      "color": "#34d399",
+      "suspicionLevel": 7,
+      "personality": "nervous",
+      "background": "Hired 8 months ago. Recently discovered to have significant gambling debts. Has been accessing files outside his clearance level for the past two weeks.",
+      "alibi": "Claims he was working late on a quarterly report.",
+      "deception": 0.6,
+      "openness": 0.6,
+      "dialogue": {
+        "greeting": "I-I've already talked to your colleagues. I don't know anything about a signal or whatever you're calling it. I was just doing my job.",
+        "keywords": {
+          "debt": "My finances are personal. That has nothing — absolutely nothing — to do with this. I'm handling it.",
+          "files": "I was doing research for Dr. Hale's project. He asked me to cross-reference some data sets. That's why I was in those directories.",
+          "alibi": "I was at my desk. You can check my login timestamps. I didn't go anywhere near the server room.",
+          "overtime": "Marcus asked me to stay late. He said the quarterly numbers needed to be cross-checked against the new lab outputs. That's all.",
+          "money": "Look, everyone has financial problems sometimes. It doesn't make me a criminal.",
+          "signal": "I heard the alarm. I thought it was a drill at first. Then Diana came running through the floor and I knew it wasn't.",
+          "marcus": "Dr. Hale was... intense. He had me pulling data at all hours. But he was a good boss. I hope he's okay.",
+          "nervous": "I'm not nervous. I'm just — this is a lot. Being interrogated. It's a lot.",
+          "contact": "What? No. I don't have outside contacts. I'm just an analyst.",
+          "phone": "My phone is personal property. You'd need a warrant for that.",
+          "default": "I've told you everything. Can I go? I have a report due tomorrow — well, I guess today now."
+        }
+      }
+    },
+    {
+      "id": "suspect-renata",
+      "name": "Renata Solís",
+      "role": "Lead Research Scientist",
+      "age": 35,
+      "avatar": "RS",
+      "color": "#f97316",
+      "suspicionLevel": 5,
+      "personality": "composed",
+      "background": "Brilliant researcher co-authoring the project with Marcus. Applied for a patent on the same technology 3 months ago under her own name. Denied access to the server vault last month.",
+      "alibi": "Claims she was in her private lab running a simulation.",
+      "deception": 0.4,
+      "openness": 0.5,
+      "dialogue": {
+        "greeting": "Detective. I've been waiting. I assume you have questions. I'll answer what I can, though I'll note that I find this entire situation professionally compromising.",
+        "keywords": {
+          "patent": "Yes, I filed a patent. That research is as much mine as it is Marcus's — more, actually. Three years of my life went into it. Then he locked me out of the server vault. You tell me what that looks like.",
+          "vault": "Marcus revoked my access six weeks ago. He claimed it was a security reassessment. I filed a formal complaint. You can read it in HR.",
+          "simulation": "The simulation ran from 22:15 to 01:30. It requires constant monitoring. I never left my lab. My access logs will show my keycard activity.",
+          "marcus": "Marcus is a colleague. Was. Is. Whatever he is now. Our professional relationship had deteriorated, but I didn't want him to disappear. I wanted my work credited.",
+          "signal": "I was aware of the project's sensitivity. The signal, if it contained what I think it contained, would be worth an extraordinary amount to a competitor.",
+          "competitor": "CrystalDyne has been trying to replicate our research for two years. They've failed. A complete data set from our servers would save them five years of work.",
+          "access": "I had standard facility access. Not the vault, as I mentioned. There are cameras in every corridor. Whoever moved through this building tonight will be on them.",
+          "anger": "I'm not angry. I'm systematic. There's a difference. Anger makes you sloppy.",
+          "money": "I have a research salary and two pending patents of my own. I'm not desperate.",
+          "default": "You're looking for someone with access, technical knowledge, and a reason. I had one of those three. Think carefully about who had all three."
+        }
+      }
+    }
+  ],
+
+  "evidence": [
+    {
+      "id": "ev-001",
+      "type": "digital",
+      "name": "Modified Security Logs",
+      "description": "Server logs show a 15-minute gap between 00:40–00:55. The deletion was performed using administrator credentials — but the session ID doesn't match any registered admin account.",
+      "icon": "📋",
+      "clueWeight": 8,
+      "tags": ["logs", "admin", "deletion"],
+      "detail": "The phantom session ID — 'SYSROOT_7734' — was used only once. It was created 3 weeks ago and never activated until tonight."
+    },
+    {
+      "id": "ev-002",
+      "type": "physical",
+      "name": "Burner Phone (Drawer)",
+      "description": "Found in Leon Park's desk drawer. Contains 3 encrypted text messages. The encryption key hasn't been cracked yet, but metadata shows the last message was sent at 00:43 AM.",
+      "icon": "📱",
+      "clueWeight": 9,
+      "tags": ["phone", "leon", "communication"],
+      "detail": "The phone's IMEI is registered to a shell company based in the Cayman Islands. The same company appears in 4 other active fraud investigations."
+    },
+    {
+      "id": "ev-003",
+      "type": "document",
+      "name": "Marcus's Resignation Letter",
+      "description": "A draft resignation letter found on Marcus's workstation. Dated three days ago. It references 'ethical concerns with the project's intended application' and mentions a name: V. Kaspar.",
+      "icon": "📄",
+      "clueWeight": 7,
+      "tags": ["marcus", "resignation", "kaspar"],
+      "detail": "V. Kaspar is a known handler for CrystalDyne's corporate intelligence division. Interpol has an open file."
+    },
+    {
+      "id": "ev-004",
+      "type": "digital",
+      "name": "Vault Access Attempt Log",
+      "description": "At 00:38, someone attempted to access the biometric vault using Diana Voss's fingerprint template — but used an emulated scan, not a live read. The system flagged it but didn't lock out.",
+      "icon": "🔐",
+      "clueWeight": 8,
+      "tags": ["vault", "diana", "biometric", "fake"],
+      "detail": "Biometric emulation requires specialized hardware costing $3,000–$8,000. It's available on the black market but leaves a specific spectral signature on the scanner glass."
+    },
+    {
+      "id": "ev-005",
+      "type": "financial",
+      "name": "Leon's Bank Statement",
+      "description": "Subpoenaed financial records show a $47,000 deposit made to Leon Park's account 6 days ago from an offshore account. The source traces back two hops before disappearing.",
+      "icon": "💳",
+      "clueWeight": 9,
+      "tags": ["leon", "money", "offshore"],
+      "detail": "The routing path passes through the same Cayman Islands shell company linked to the burner phone."
+    },
+    {
+      "id": "ev-006",
+      "type": "physical",
+      "name": "Spectral Residue on Scanner",
+      "description": "Forensics found synthetic polymer residue on Vault Scanner #2 — consistent with a 3D-printed fingerprint overlay. The overlay was destroyed, but traces remain.",
+      "icon": "🔬",
+      "clueWeight": 7,
+      "tags": ["vault", "biometric", "physical", "forensics"],
+      "detail": "Leon Park's hobby, listed on his employee profile: 3D printing. He has a Bambu Lab X1 Carbon registered to his home address."
+    }
+  ],
+
+  "documents": [
+    {
+      "id": "doc-001",
+      "title": "Project AXIOM — Briefing Summary",
+      "classification": "TOP SECRET",
+      "content": "Project AXIOM is NovaTech's proprietary quantum signal compression algorithm. Capable of transmitting encrypted payloads across standard networks without detection. Military and intelligence applications are significant. Estimated market value to a foreign state actor: $400M–$2B.",
+      "author": "Dr. Marcus Hale",
+      "date": "2024-01-15"
+    },
+    {
+      "id": "doc-002",
+      "title": "HR Complaint — R. Solís re: Vault Access",
+      "classification": "CONFIDENTIAL",
+      "content": "Dr. Renata Solís has filed a formal complaint regarding the revocation of her server vault access by Dr. Marcus Hale on 2024-02-14. Dr. Solís claims this action violates the co-authorship agreement. Management review pending. Access revocation stands pending resolution.",
+      "author": "HR Department",
+      "date": "2024-02-20"
+    },
+    {
+      "id": "doc-003",
+      "title": "Interpol Advisory — V. Kaspar",
+      "classification": "LAW ENFORCEMENT SENSITIVE",
+      "content": "Viktor Kaspar, 44, operates as a corporate intelligence broker. Known clients include CrystalDyne AG (Switzerland). Kaspar specializes in the acquisition of pre-patent research data through human assets inside target organizations. Currently under observation. Do not apprehend without authorization.",
+      "author": "Interpol Digital Crime Division",
+      "date": "2024-03-02"
+    }
+  ],
+
+  "clueConnections": [
+    { "from": "ev-002", "to": "ev-005", "label": "Same shell company" },
+    { "from": "ev-004", "to": "ev-006", "label": "Biometric emulation" },
+    { "from": "ev-001", "to": "ev-002", "label": "Timeline matches 00:43" },
+    { "from": "ev-003", "to": "doc-003", "label": "V. Kaspar link" },
+    { "from": "ev-005", "to": "ev-002", "label": "Offshore payment" }
+  ],
+
+  "solution": {
+    "culprit": "suspect-leon",
+    "motive": "financial",
+    "method": "Leon Park was recruited by Viktor Kaspar and paid $47,000 to steal Project AXIOM data. He used his 3D printing skills to create a biometric overlay to spoof Diana's fingerprint, created a phantom admin session, extracted the data, and transmitted it at 00:43 before triggering an emergency exit."
+  },
+
+  "endings": {
+    "correct": {
+      "title": "Case Closed",
+      "grade": "S",
+      "description": "Outstanding work, Detective. Leon Park was apprehended attempting to board a flight to Zurich. Viktor Kaspar's network has been flagged with Interpol. Project AXIOM data was recovered from an encrypted dropbox before it reached CrystalDyne. Marcus Hale is safe — he went into hiding after receiving threats.",
+      "scoreBonus": 300
+    },
+    "partial": {
+      "title": "Partial Victory",
+      "grade": "B",
+      "description": "You identified Leon Park's involvement but missed the full Kaspar connection. Leon was arrested, but Kaspar's network remains active. The data may still be in transit.",
+      "scoreBonus": 100
+    },
+    "wrong": {
+      "title": "Wrong Conclusion",
+      "grade": "F",
+      "description": "Your accusation was incorrect. The real culprit has escaped. Project AXIOM data is now in CrystalDyne's hands. Leon Park disappears 48 hours later. This case goes cold.",
+      "scoreBonus": 0
+    }
+  }
+}
